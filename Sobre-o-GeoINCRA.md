@@ -61,44 +61,57 @@
 
 ### Consultar base do INCRA
 Conecta a base de dados do INCRA e carrega camada de imóveis a partir de um retângulo selecionado pelo usuário. Também é possível baixar dados dos imóveis certificados nos formatos CSV e SHP, obtendo-se mais informações complementares.
-<div align="center">
- 
-https://user-images.githubusercontent.com/88212377/161463026-7c2c333e-0edf-4dea-823b-479e858b4c13.mp4
-   
+<div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
+ href="https://www.youtube.com/watch?v=w_SNgWt7LZw&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=1"><img
+ style="border: 2px solid ;" alt="GeoINCRA no QGIS"
+ title="Assistir vídeo"
+ src="https://user-images.githubusercontent.com/88212377/161465734-d3469aae-637b-4244-9351-85324aca60ec.png"></a>
+<br>
 </div>
 
 ### CSV do INCRA para camada PointZ
 Esta ferramenta transforma um arquivo CSV de vértices do INCRA em uma camada do tipo PointZ.
-<div align="center">
-    
-https://user-images.githubusercontent.com/88212377/161395789-9c55d2d3-3e60-4a2e-92b9-a16a204a87c5.mp4
-    
+
+<div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
+ href="https://www.youtube.com/watch?v=Wt7tGVO6KWM&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=2"><img
+ style="border: 2px solid ;" alt="GeoINCRA no QGIS"
+ title="Assistir vídeo"
+ src="https://user-images.githubusercontent.com/25651083/161523725-8800e8fb-6e70-41ed-9035-9ed8dd59e57f.JPG"></a>
+<br>
 </div>
+
 
 ### Alimentar camada vértice
 Esta ferramenta carrega as feições selecionadas de uma camada de pontos para dentro da camada vértices do banco de dados GeoRural.
-<div align="center">
-    
-https://user-images.githubusercontent.com/88212377/161395699-088309e5-d25b-4745-926e-0edddc37b091.mp4
-    
+<div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
+ href="https://www.youtube.com/watch?v=cs_6iKLWrZM&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=3"><img
+ style="border: 2px solid ;" alt="GeoINCRA no QGIS"
+ title="Assistir vídeo"
+ src="https://user-images.githubusercontent.com/25651083/161524170-0d974ebe-6b4f-4fa0-8e85-dd8b2fdc048d.JPG"></a>
+<br>
 </div>
+
 
 ### Baixar planilha ODS do SIGEF
 Gera uma planilha ODS vazia para preenchimento com os dados gerados no TXT.
-<div align="center">
-    
-https://user-images.githubusercontent.com/88212377/161395839-00643672-4ff0-4336-aba4-6edcd1459612.mp4
-    
+<div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
+ href="https://www.youtube.com/watch?v=wkbCpkf_KrM&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=4"><img
+ style="border: 2px solid ;" alt="GeoINCRA no QGIS"
+ title="Assistir vídeo"
+ src="https://user-images.githubusercontent.com/25651083/161524642-c44df9dd-2f41-4107-afd2-a8854216709f.JPG"></a>
+<br>
 </div>
+
 
 ### Gerar TXT para Planilha ODS
 Cria um arquivo de Texto (TXT) com todas os dados necessários para preencher a planilha ODS do SIGEF.
-<div align="center">
-    
-https://user-images.githubusercontent.com/88212377/161395898-a09d962e-33a8-4da9-a3b2-c9f06eb5b403.mp4
-    
+<div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
+ href="https://www.youtube.com/watch?v=i0ZuyZGzQDc&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=5"><img
+ style="border: 2px solid ;" alt="GeoINCRA no QGIS"
+ title="Assistir vídeo"
+ src="https://user-images.githubusercontent.com/25651083/161524982-5561438b-342a-43ce-bd0f-4f067b95dc53.JPG"></a>
+<br>
 </div>
-
 
 
 ## Banco de Dados GeoRural
@@ -1208,8 +1221,13 @@ do Brasil (IBGE)</span><span
 Observação: Também podem ser utilizadas as camadas “hist_vertice”, “hist_limite” e “hist_parcela” para armazenamento dos dados de georreferenciamento anteriores e, assim, manter o histórico de todos os trabalhos, possibilitando a consulta dos códigos anteriores, análises e relatórios de desempenho.
 <br>
 
-https://user-images.githubusercontent.com/88212377/161396633-24f01f9c-a15b-46c8-84db-c4a6acd49a27.mp4
-
+<div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
+ href="https://www.youtube.com/watch?v=o_dbmM-OJFw&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=6"><img
+ style="border: 2px solid ;" alt="GeoINCRA no QGIS"
+ title="Assistir vídeo"
+ src="https://user-images.githubusercontent.com/25651083/161525350-c4d2dfe0-4941-4a09-ae47-73388f40d908.JPG"></a>
+<br>
+</div>
 
 
 ## Como contribuir aprendendo mais
