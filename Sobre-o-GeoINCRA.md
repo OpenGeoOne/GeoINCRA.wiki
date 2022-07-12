@@ -25,11 +25,17 @@
       <ul>
         <li><a href="#alimentar-camada-vértice">Alimentar camada vértice</a></li>
       </ul>
+     <ul>
+        <li><a href="#preencher-código-do-vértice">Preencher código do vértice</a></li>
+      </ul>
       <ul>
         <li><a href="#baixar-planilha-ods-do-sigef">Baixar planilha ODS do SIGEF</a></li>
       </ul>
       <ul>
         <li><a href="#gerar-txt-para-planilha-ods">Gerar TXT para Planilha ODS</a></li>
+      </ul>
+      <ul>
+        <li><a href="#georural-para-topogeo">GeoRural para TopoGeo</a></li>
       </ul>
       </li>
       <li>
@@ -92,6 +98,17 @@ Esta ferramenta carrega as feições selecionadas de uma camada de pontos para d
 </div>
 
 
+### Preencher código do vértice
+Esta ferramenta preenche automaticamente o atributo "código do vértice" da camada "vértice", inserindo-se uma única vez o código do credenciado e o número inicial para cada tipo de vértice. Observação: É necessário que o campo "ordem do vértice" esteja preenchido corretamente.
+<div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
+ href="https://www.youtube.com/watch?v=cs_6iKLWrZM&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=3"><img
+ style="border: 2px solid ;" alt="GeoINCRA no QGIS"
+ title="Assistir vídeo"
+ src="https://user-images.githubusercontent.com/25651083/161524170-0d974ebe-6b4f-4fa0-8e85-dd8b2fdc048d.JPG"></a>
+<br>
+</div>
+
+
 ### Baixar planilha ODS do SIGEF
 Gera uma planilha ODS vazia para preenchimento com os dados gerados no TXT.
 <div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
@@ -105,6 +122,17 @@ Gera uma planilha ODS vazia para preenchimento com os dados gerados no TXT.
 
 ### Gerar TXT para Planilha ODS
 Cria um arquivo de Texto (TXT) com todas os dados necessários para preencher a planilha ODS do SIGEF.
+<div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
+ href="https://www.youtube.com/watch?v=i0ZuyZGzQDc&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=5"><img
+ style="border: 2px solid ;" alt="GeoINCRA no QGIS"
+ title="Assistir vídeo"
+ src="https://user-images.githubusercontent.com/25651083/161524982-5561438b-342a-43ce-bd0f-4f067b95dc53.JPG"></a>
+<br>
+</div>
+
+### GeoRural para TopoGeo
+Esta ferramenta copia as feições das camadas "vértices", "limites" e "parcela" do banco de dados GeoRural para as camdas "ponto limite", "elemento confrontante" e "área do imóvel" do banco [**TopoGeo**](https://geoone.com.br/ebooks/ebook_gratis/), aproveitando-se os atributos em comum.
+Com a feições no modelo TopoGeo, é possível gerar o Memorial Descritivo e Planta Topográfica automaticamente.
 <div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
  href="https://www.youtube.com/watch?v=i0ZuyZGzQDc&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=5"><img
  style="border: 2px solid ;" alt="GeoINCRA no QGIS"
@@ -245,6 +273,38 @@ da camada v&eacute;rtice<o:p></o:p></p>
       <p class="MsoNormal"
  style="margin-bottom: 0cm; line-height: normal;"><span
  style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">REAL&nbsp;</span><span
+ style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+      </td>
+      <td
+ style="padding: 0cm 7.5pt; background: whitesmoke none repeat scroll 0%; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
+      <p class="MsoNormal"
+ style="margin-bottom: 0cm; text-align: center; line-height: normal;"
+ align="center"><span
+ style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">-</span><span
+ style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+      </td>
+    </tr>
+    <tr style="">
+      <td
+ style="padding: 0cm 7.5pt; background: whitesmoke none repeat scroll 0%; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
+      <p class="MsoNormal"
+ style="margin-bottom: 0cm; text-align: center; line-height: normal;"
+ align="center"><span
+ style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">4</span><span
+ style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+      </td>
+      <td
+ style="padding: 0cm 7.5pt; background: whitesmoke none repeat scroll 0%; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
+      <p class="MsoNormal"
+ style="margin-bottom: 0cm; line-height: normal;"><span
+ style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">indice&nbsp;</span><span
+ style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+      </td>
+      <td
+ style="padding: 0cm 7.5pt; background: whitesmoke none repeat scroll 0%; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
+      <p class="MsoNormal"
+ style="margin-bottom: 0cm; line-height: normal;"><span
+ style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">INT&nbsp;</span><span
  style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
       </td>
       <td
@@ -698,7 +758,7 @@ da camada parcela<o:p></o:p></p>
  style="padding: 0cm 7.5pt; background: whitesmoke none repeat scroll 0%; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
       <p class="MsoNormal"
  style="margin-bottom: 0cm; line-height: normal;"><span
- style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">MEDIUMINT&nbsp;</span><span
+ style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">INT&nbsp;</span><span
  style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
       </td>
       <td
@@ -735,7 +795,7 @@ da camada parcela<o:p></o:p></p>
  style="padding: 0cm 7.5pt; background: whitesmoke none repeat scroll 0%; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
       <p class="MsoNormal"
  style="margin-bottom: 0cm; line-height: normal;"><span
- style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">MEDIUMINT&nbsp;</span><span
+ style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">INT&nbsp;</span><span
  style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
       </td>
       <td
@@ -836,16 +896,19 @@ da camada parcela<o:p></o:p></p>
  style="padding: 0cm 7.5pt; background: whitesmoke none repeat scroll 0%; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
       <p class="MsoNormal"
  style="margin-bottom: 0cm; line-height: normal;"><span
- style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">MEDIUMINT&nbsp;</span><span
+ style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">INT&nbsp;</span><span
  style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
       </td>
       <td
  style="padding: 0cm 7.5pt; background: whitesmoke none repeat scroll 0%; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
       <p class="MsoNormal"
  style="margin-bottom: 0cm; text-align: center; line-height: normal;"
- align="center"><span
- style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">-</span><span
- style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
+ align="left"><span
+ style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
+          <p>1 - Imóvel Registrado</p>
+          <p>2 - Área Titulada não Registrada</p>
+          <p>3 - Área não Titulada</p>
+          </span><span style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
       </td>
     </tr>
     <tr style="">
@@ -868,7 +931,7 @@ da camada parcela<o:p></o:p></p>
  style="padding: 0cm 7.5pt; background: whitesmoke none repeat scroll 0%; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">
       <p class="MsoNormal"
  style="margin-bottom: 0cm; line-height: normal;"><span
- style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">MEDIUMINT&nbsp;</span><span
+ style="background: whitesmoke none repeat scroll 0%; font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif; color: black; -moz-background-clip: initial; -moz-background-origin: initial; -moz-background-inline-policy: initial;">INT&nbsp;</span><span
  style="font-size: 12pt; font-family: &quot;Times New Roman&quot;,serif;"><o:p></o:p></span></p>
       </td>
       <td
@@ -1188,6 +1251,8 @@ do Brasil (IBGE)</span><span
 </div>
 Observação: Também podem ser utilizadas as camadas “hist_vertice”, “hist_limite” e “hist_parcela” para armazenamento dos dados de georreferenciamento anteriores e, assim, manter o histórico de todos os trabalhos, possibilitando a consulta dos códigos anteriores, análises e relatórios de desempenho.
 <br>
+<br>
+<b>Conheça o banco GeoRural no QGIS:</b>
 
 <div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
  href="https://www.youtube.com/watch?v=o_dbmM-OJFw&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=6"><img
@@ -1226,12 +1291,22 @@ Observação: Também podem ser utilizadas as camadas “hist_vertice”, “his
            src="https://user-images.githubusercontent.com/88212377/162043665-0508af3f-83f5-4bc4-847f-0e81b8261e77.JPG">
            </a>
           </td>
+          <td><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/abeca.pe/">
+          <img title="ABECA-PE" style="border: 0px solid ; width: 200px; " alt="abeca-pe"
+           src="https://user-images.githubusercontent.com/25651083/178548305-85664a78-1dcc-4fda-9a07-af450480a32d.jpg">
+           </a>
+          </td>
+          <td><a target="_blank" rel="noopener noreferrer" href="https://www.ufpe.br/engenharia-cartografica-bacharelado-ctg">
+          <img title="DECart-UFPE" style="border: 0px solid ; width: 200px; " alt="decart"
+           src="https://user-images.githubusercontent.com/25651083/178548325-c32594ea-8a8a-465d-b688-459cb4753c15.jpg">
+           </a>
+          </td>
         </tr>
       </tbody>
 </div>
 
-
 ## Autores
+
 
 <b>Tiago Prudencio</b>
 <div style="text-align: center;"><a
@@ -1248,5 +1323,3 @@ Observação: Também podem ser utilizadas as camadas “hist_vertice”, “his
  title="Leandro França"
  src="https://user-images.githubusercontent.com/25651083/178389727-7cf09fab-1c8f-4184-b80d-3a698de7c1be.png"></a>
 <br>
-
-
