@@ -1233,7 +1233,7 @@ Observação: Também podem ser utilizadas as camadas “hist_vertice”, “his
 
 ## Autores
 
-Tiago Prudencio 
+<b>Tiago Prudencio</b>
 <div style="text-align: center;"><a
  href="https://www.linkedin.com/in/tiago-prudencio-a665a7203/"><img
  style="border: 0px solid ;width: 2px" alt="GeoINCRA no QGIS"
@@ -1241,7 +1241,7 @@ Tiago Prudencio
  src="https://user-images.githubusercontent.com/25651083/178389727-7cf09fab-1c8f-4184-b80d-3a698de7c1be.png"></a>
 <br>
 
-Leandro França
+<b>Leandro França</b>
 <div style="text-align: center;"><a
  href="https://www.linkedin.com/in/leandro-fran%C3%A7a-93093714b/"><img
  style="border: 0px solid ;width: 2px" alt="GeoINCRA no QGIS"
