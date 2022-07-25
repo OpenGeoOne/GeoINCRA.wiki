@@ -101,13 +101,12 @@ Esta ferramenta carrega as feições selecionadas de uma camada de pontos para d
 ### Preencher código do vértice
 Esta ferramenta preenche automaticamente o atributo "código do vértice" da camada "vértice", inserindo-se uma única vez o código do credenciado e o número inicial para cada tipo de vértice. Observação: É necessário que o campo "ordem do vértice" esteja preenchido corretamente.
 <div style="text-align: center;"><a target="_blank" rel="noopener noreferrer"
- href="https://www.youtube.com/watch?v=cs_6iKLWrZM&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=3"><img
- style="border: 2px solid ;" alt="GeoINCRA no QGIS"
+ href="https://www.youtube.com/watch?v=rcHxI5aJOQo&list=PLswoyLl1BbPrH3_UohisBnBQ5_-nsaDQD&index=8"><img
+ style="border: 2px solid width: 100%;" alt="GeoINCRA no QGIS"
  title="Assistir vídeo"
- src="https://user-images.githubusercontent.com/25651083/161524170-0d974ebe-6b4f-4fa0-8e85-dd8b2fdc048d.JPG"></a>
+ src="https://user-images.githubusercontent.com/25651083/180705521-be00e7d2-72f5-4b1d-8d57-35629f747c0a.JPG"></a>
 <br>
 </div>
-
 
 ### Baixar planilha ODS do SIGEF
 Gera uma planilha ODS vazia para preenchimento com os dados gerados no TXT.
