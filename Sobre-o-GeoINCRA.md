@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/OpenGeoOne/GeoINCRA/blob/main/images/INCRA_GeoOne.jpg?raw=true" alt="Plugin GeoINCRA" width="90">
+  <img src="https://github.com/OpenGeoOne/GeoINCRA/blob/main/images/INCRA_GeoOne.jpg?raw=true" alt="Plugin GeoINCRA" width="250">
 </p>
 
 # GeoINCRA
